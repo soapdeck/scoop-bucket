@@ -1,18 +1,18 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Desktop client for testing SOAP web services, with WS-Security and mutual TLS.",
     "homepage": "https://soapdeck.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/soapdeck/soapdeck/releases/download/v1.1.0/soapdeck-v1.1.0-windows-amd64.zip",
-            "hash": "b1f4c278f2aba0a27154118029c47c73233b1a7228d1ac58f87c42405e3de7c3",
-            "extract_dir": "soapdeck-v1.1.0-windows-amd64"
+            "url": "https://github.com/soapdeck/soapdeck/releases/download/v1.1.1/soapdeck-v1.1.1-windows-amd64.zip",
+            "hash": "3987274688e04bccd21e51e27fc3350e9b3d5a803aab00253f4f699ae799548d",
+            "extract_dir": "soapdeck-v1.1.1-windows-amd64"
         },
         "arm64": {
-            "url": "https://github.com/soapdeck/soapdeck/releases/download/v1.1.0/soapdeck-v1.1.0-windows-arm64.zip",
-            "hash": "f2aabb301696f057ec13b11621d87d21358a2fe2d7c5a0948c2c102a169a7158",
-            "extract_dir": "soapdeck-v1.1.0-windows-arm64"
+            "url": "https://github.com/soapdeck/soapdeck/releases/download/v1.1.1/soapdeck-v1.1.1-windows-arm64.zip",
+            "hash": "1123a25936a4faecaddc376a158b4aebf1034eb9bc104cd4141dc3a3f6bcb0a9",
+            "extract_dir": "soapdeck-v1.1.1-windows-arm64"
         }
     },
     "bin": "soapdeck.exe",
